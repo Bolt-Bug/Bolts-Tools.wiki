@@ -29,9 +29,11 @@ LoadClass ======= Returns A Saved Class<br>
 ***
 Type [BoltsSave(`SavedVariableType.Type`) Above A string Variable To Get A Dropdown Of All Saved Variables.
 
-`Type` = Any, Float, Int, String, Bool, Class.
+`Type` = Any, Float, Int, String, Bool, Class.<br>
+<img width="492" height="141" alt="image" src="https://github.com/user-attachments/assets/77746979-781b-46ae-badc-bb0c53772800" />
 
-![](url)
+***
+
 Save File Name = The Name Of The Save File.
 If You Want It In A Folder, Then Set It To FolderName/FileName.json
 
@@ -39,5 +41,10 @@ Use Persistent Data Path = Use The C:\User\ _UserName_ \AppData\LocalLos\Company
 
 Use Encryption = Do You Want To Encrypt The Data In The File. (Note, The Encryption Is Not Strong, It's Just There To Make It Harder To Read The File).
 
+<img width="400" height="468" alt="screenshot" src="https://github.com/user-attachments/assets/0bc61b06-da83-4201-b2e2-4b88d36d5351" />
+
 Show Saved Data = Shows You All Your Saved Variables Like This:
-![](url)
+
+<img width="400" height="468" alt="screenshot" src="https://github.com/user-attachments/assets/caf7cde0-be70-485e-86f6-48b59082ca99" />
+
+***
