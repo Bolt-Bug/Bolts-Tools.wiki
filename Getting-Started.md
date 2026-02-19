@@ -1,6 +1,4 @@
-### To Start
-<br>
-Download The Addressable Asset (Package Manager -> Unity Registry -> Addressable).<br>
+To Start, Download The Addressable Asset (Package Manager -> Unity Registry -> Addressable).<br>
 Then Download And Import [Bolts Tools](url).
 
 <br></br><br></br>
