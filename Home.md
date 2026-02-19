@@ -2,7 +2,7 @@
 
 <br></br>
 **Table Of Content:**
-* [Getting Started](url)
+* [Getting Started](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Getting-Started)
 
 * [Bolts Comment Attribute](url)
 * [Bolts Input Action Attribute](url)
