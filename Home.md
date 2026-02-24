@@ -10,15 +10,15 @@ Start
 
 <br></br>
 **Small Tools:**
-* [Grid Spawner](url)
-* [Screenshot](url)
-* [Make SO](url)
-* [Select All With Component](url)
-* [Batch Renamer](url)
+* [Grid Spawner](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Grid-Spawner)
+* [Screenshot](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Screenshot)
+* [Make SO](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Make-SO)
+* [Select All With Component](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Select-All-With-Component)
+* [Batch Renamer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Batch-Renamer)
 
 <br><br>
 **Custom Components:**
-* [Bolts Box Collider](url)
+* [Bolts Box Collider](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Box-Collider)
 
 <br><br>
 [Download](url)
