@@ -8,5 +8,17 @@ Start
 * [Bolts Shader Property Attribute](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Shader-Property-Attribute)
 * [Bolts Saving Tool](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Saving-Tool)
 
+<br></br>
+**Small Tools:**
+* [Grid Spawner](url)
+* [Screenshot](url)
+* [Make SO](url)
+* [Select All With Component](url)
+* [Batch Renamer](url)
+
+<br><br>
+**Custom Components:**
+* [Bolts Box Collider](url)
+
 <br><br>
 [Download](url)
