@@ -7,6 +7,8 @@ Start
 * [Bolts Input Action Attribute](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Input-Action-Attribute)
 * [Bolts Shader Property Attribute](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Shader-Property-Attribute)
 * [Bolts Saving Tool](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Saving-Tool)
+* [Bolts Debug Window](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Debug)
+* [Bolts Commands](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Commands)
 
 <br></br>
 **Small Tools:**
@@ -21,4 +23,4 @@ Start
 * [Bolts Box Collider](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Box-Collider)
 
 <br><br>
-[Download](url)
+[Download](https://assetstore.unity.com/packages/slug/362682)
