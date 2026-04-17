@@ -21,6 +21,7 @@ Start
 <br><br>
 **Custom Components:**
 * [Bolts Box Collider](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Box-Collider)
+* [Bolts Material Instance Editor](url)
 
 <br><br>
 [Download](https://assetstore.unity.com/packages/slug/362682)
