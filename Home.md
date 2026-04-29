@@ -12,6 +12,8 @@ Start
 * [Bolts Saving Tool](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Saving-Tool)
 * [Bolts Debug Window](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Debug)
 * [Bolts Commands](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Commands)
+* [Bolts Edit ScriptableObjects](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Edit-ScriptableObjects)
+* [Bolts Timer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Timer)
 
 <br></br>
 **Small Tools:**
