@@ -12,7 +12,6 @@ Start
 * [Bolts Saving Tool](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Saving-Tool)
 * [Bolts Debug Window](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Debug)
 * [Bolts Commands](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Commands)
-* [Bolts Edit ScriptableObjects](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Edit-ScriptableObjects)
 * [Bolts Timer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Timer)
 
 <br></br>
@@ -21,7 +20,8 @@ Start
 * [Screenshot](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Screenshot)
 * [Make SO](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Make-SO)
 * [Select All With Component](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Select-All-With-Component)
-* [Batch Renamer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Batch-Renamer)
+* [Batch Renamer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Batch-Renamer)t
+* [Bolts Edit ScriptableObjects](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Edit-ScriptableObjects)
 
 <br><br>
 **Custom Components:**
