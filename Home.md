@@ -20,7 +20,7 @@ Start
 * [Screenshot](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Screenshot)
 * [Make SO](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Make-SO)
 * [Select All With Component](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Select-All-With-Component)
-* [Batch Renamer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Batch-Renamer)t
+* [Batch Renamer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Batch-Renamer)
 * [Bolts Edit ScriptableObjects](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Edit-ScriptableObjects)
 
 <br><br>
