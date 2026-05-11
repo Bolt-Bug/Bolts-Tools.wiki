@@ -13,6 +13,7 @@ Start
 * [Bolts Debug Window](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Debug)
 * [Bolts Commands](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Commands)
 * [Bolts Timer](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Timer)
+* [Bolts Notes](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Notes)
 
 <br></br>
 **Small Tools:**
