@@ -12,4 +12,9 @@ Type StartCoroutine(BoltsTimer.WaitForSeconds(`sec`, `F`)); To Do An Action Afte
 Type StartCoroutine(BoltsTimer.WaitForAnimation(`animator`, `clipName`, `F`)); To Run An Action After An Animation Is Done Playing. <br>
 `animator` = The Animator That Is Playing The Animation. <br>
 `clipName` = The Name Of The Animation Clip. <br>
-`F` = The Action To Run.
+`F` = The Action To Run. <br><br>
+
+Type BoltsTimer.FreezeGame(); To Freeze The Game.<br><br>
+
+Type StartCoroutine(BoltsTimer.FrameStep(`frames`)); To Step Frames.<br>
+`frames` = The Number Of Frames To Step.
