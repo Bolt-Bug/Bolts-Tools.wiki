@@ -27,9 +27,10 @@ GetType
 </div><!--EndFragment-->
 
 ***
-Type [BoltsSave(`SavedVariableType.Type`) Above A string Variable To Get A Dropdown Of All Saved Variables. <br>
+Type [BoltsSave(`SavedVariableType.Type`, saveIndex) Above A string Variable To Get A Dropdown Of All Saved Variables. <br>
 
-`Type` = `Any`, `Float`, `Int`, `String`, `Bool`, Class. <br> <br>
+`Type` = `Any`, `Float`, `Int`, `String`, `Bool`, Class. <br> 
+`SaveIndex` = The Index Of The Save File, Can Be Left Empty <br><br>
 <img width="492" height="141" alt="image" src="https://github.com/user-attachments/assets/77746979-781b-46ae-badc-bb0c53772800" /> <br>
 
 ***
@@ -40,13 +41,22 @@ If You Want It In A Folder, Then Set It To `FolderName`/`FileName.json`. <br>
 `Use Persistent Data Path` = Use The C:\User\_UserName_\AppData\LocalLow\CompanyName\ProjectName.<br>
 
 `Use Encryption` = Do You Want To Encrypt The Data In The File. (Note, The Encryption Is Not Strong, It's Just There To Make It Harder To Read The File). <br>
-
-<img width="400" height="468" alt="screenshot" src="https://github.com/user-attachments/assets/0bc61b06-da83-4201-b2e2-4b88d36d5351" /> <br>
+`Save File` = The Save File You Want To Add Default Values To. <br>
+`Reload JSON` = Reloads The Save File. <br><br>
+<img width="499" height="306" alt="image" src="https://github.com/user-attachments/assets/d25dd28e-458e-4bde-b32f-1a328a8ca317" /><br>
 
 ***
 
 Show Saved Data = Shows You All Your Saved Variables Like This:
 
-<img width="400" height="468" alt="screenshot" src="https://github.com/user-attachments/assets/caf7cde0-be70-485e-86f6-48b59082ca99" />
+<img width="495" height="429" alt="image" src="https://github.com/user-attachments/assets/78fd9312-3e6f-4508-9384-b2d29adf01dd" />
+
+***
+
+`Save Type` = The Type You Want Have A Default Value. <br>
+`Value Name` = The Name Of The Saved Variable. <br>
+`Saved X` = The Value Of The Variable. <br>
+
+<img width="501" height="174" alt="image" src="https://github.com/user-attachments/assets/2b7177b2-a118-4b98-9573-26da0754e13b" />
 
 ***
