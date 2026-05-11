@@ -42,6 +42,8 @@ If You Want It In A Folder, Then Set It To `FolderName`/`FileName.json`. <br>
 
 `Use Encryption` = Do You Want To Encrypt The Data In The File. (Note, The Encryption Is Not Strong, It's Just There To Make It Harder To Read The File). <br>
 `Save File` = The Save File You Want To Add Default Values To. <br>
+If You Want To Add More Save Files, Go To `Assets/Resources/SaveSettings`. <br>
+
 `Reload JSON` = Reloads The Save File. <br><br>
 <img width="499" height="306" alt="image" src="https://github.com/user-attachments/assets/d25dd28e-458e-4bde-b32f-1a328a8ca317" /><br>
 
