@@ -27,7 +27,7 @@ GetType
 </div><!--EndFragment-->
 
 ***
-Type [BoltsSave(`SavedVariableType.Type`, saveIndex) Above A string Variable To Get A Dropdown Of All Saved Variables. <br>
+Type [BoltsSave(`SavedVariableType.Type`, saveIndex)] Above A string Variable To Get A Dropdown Of All Saved Variables. <br>
 
 `Type` = `Any`, `Float`, `Int`, `String`, `Bool`, Class. <br> 
 `SaveIndex` = The Index Of The Save File, Can Be Left Empty <br><br>
