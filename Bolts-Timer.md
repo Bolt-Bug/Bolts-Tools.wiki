@@ -17,4 +17,9 @@ Type StartCoroutine(BoltsTimer.WaitForAnimation(`animator`, `clipName`, `F`)); T
 Type BoltsTimer.FreezeGame(); To Freeze The Game.<br><br>
 
 Type StartCoroutine(BoltsTimer.FrameStep(`frames`)); To Step Frames.<br>
-`frames` = The Number Of Frames To Step.
+`frames` = The Number Of Frames To Step. <br><br>
+
+Type StartCoroutine(BoltsTimer.HoldInput(`condition`, `frames`, `toDo`)); To For X Frames And Checks If A Condition Is True And Then Run An Action. <br>
+`condition` = The Condition For The Action To Run. <br>
+`frames` = Max Frames To Wait. <br>
+`toDo` = The Action To Run. <br>
