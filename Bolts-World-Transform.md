@@ -1,0 +1,1 @@
+Makes It So You Can Edit The World Transform Of A Child In The Inspector.
