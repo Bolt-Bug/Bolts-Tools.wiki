@@ -9,6 +9,7 @@ Start
 * [Bolts Animation Parameter Attribute](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Animation-Parameter-Attribute)
 * [Bolts Tool Tip Attribute](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Tool-Tip)
 * [Bolts Shader Property Attribute](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Shader-Property-Attribute)
+* [Bolts Static Viewer Attribute](https://github.com/Bolt-Bug/Bolts-Tools/wiki/Bolts-Static-Viewer-Attribute)
 * [Bolts Saving Tool](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Saving-Tool)
 * [Bolts Debug Window](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Debug)
 * [Bolts Commands](https://github.com/Bolt-Bug/Boolts-Tools/wiki/Bolts-Commands)
